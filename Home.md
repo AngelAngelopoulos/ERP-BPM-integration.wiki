@@ -1,6 +1,6 @@
 ### Overview
 1. [[Introduction]] 
-BORRAR
+
 ### Configuration
 1. [[Requisites]]
 2. [[ERPNext Installation]]
