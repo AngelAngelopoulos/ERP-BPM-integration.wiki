@@ -16,3 +16,10 @@ This is not suitable when multiple services are installed on cluster with shared
 Make sure you've cloned this repository and switch to the directory before executing following commands.
 
 ### Setup Environment Variables
+
+Copy the example docker environment file to .env:
+
+For local setup
+```
+cp env-local .env
+```
