@@ -15,4 +15,4 @@ This is not suitable when multiple services are installed on cluster with shared
 
 Make sure you've cloned this repository and switch to the directory before executing following commands.
 
-## Setup Environment Variables
+### Setup Environment Variables
