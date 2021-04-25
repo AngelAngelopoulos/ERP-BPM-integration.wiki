@@ -5,7 +5,9 @@ git clone https://github.com/frappe/frappe_docker.git
 cd frappe_docker
 ```
 
-The following installation is for single bench if you want to consult other forms of installation consult the [documentation](https://github.com/frappe/frappe_docker)
+The following installation is for single bench if you want to consult other forms of installation consult the [documentation](https://github.com/frappe/frappe_docker).
+
+### Single bench
 
 This setup starts traefik service as part of single docker-compose project. It is quick to get started locally or on production for a single server with single deployment.
 
