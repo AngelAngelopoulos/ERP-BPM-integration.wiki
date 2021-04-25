@@ -23,3 +23,4 @@ For local setup
 ```
 cp env-local .env
 ```
+If you want to see what this file contains, consult the [documentation](https://github.com/frappe/frappe_docker/blob/develop/docs/single-bench.md).
