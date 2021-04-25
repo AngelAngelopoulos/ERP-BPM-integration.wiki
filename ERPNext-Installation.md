@@ -17,7 +17,7 @@ Make sure you've cloned this repository and switch to the directory before execu
 
 ### Setup Environment Variables
 
-Copy the example docker environment file to .env:
+Copy the example docker environment file to `.env`:
 
 For local setup
 ```
