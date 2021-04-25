@@ -39,7 +39,7 @@ Notes:
 * If it is the first time running and site is being initialized, it can take multiple minutes for the site to be up. Monitor `site-creator` container logs to check progress. Use command `docker logs <project-name>_site-creator_1 -f`
 * After the site is ready the username is `Administrator` and the password is `$ADMIN_PASSWORD`
 * The local deployment is for testing and REST API development purpose only
-* A complete development environment is available [here](https://github.com/frappe/frappe_docker/tree/develop/development)
+* A complete development environment is available [here](https://github.com/frappe/frappe_docker/tree/develop/development).
 
 ### Updating and Migrating Sites
 
