@@ -1,0 +1,29 @@
+Note: The complete documentation can be consulted on its official [website](https://docs.openfaas.com/cli/install/).
+
+## Linux or macOS
+### Utility script with curl:
+```
+$ curl -sSL https://cli.openfaas.com | sudo -E sh
+```
+The flag -E allows for any http_proxy environmental variables to be passed through to the installation bash script.
+
+Non-root with curl downloads the binary into your current directory and will then print installation instructions:
+```
+$ curl -sSL https://cli.openfaas.com | sh
+```
+
+### Via brew:
+```
+$ brew install faas-cli
+```
+Note: The brew release may not run the latest minor release but is updated regularly.
+
+## Windows
+To install the faas-cli on Windows go to [Releases](https://github.com/openfaas/faas-cli/releases) and download the latest faas-cli.exe.
+### In PowerShell:
+```
+$version = (Invoke-WebRequest "https://api.github.com/repos/openfaas/faas-cli/releases/latest" | ConvertFrom-Json)[0].tag_name
+(New-Object System.Net.WebClient).DownloadFile("https://github.com/openfaas/faas-cli/releases/download/$version/faas-cli.exe", "faas-cli.exe")
+```
+
+For more information about faas-cli you can consult the following [site](https://github.com/openfaas/faas-cli).
