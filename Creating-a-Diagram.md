@@ -35,7 +35,7 @@ In another case we can click and select the start event and a little menu appear
 You can follow the [tutorial to learn how to create process diagrams](https://stage.docs.zeebe.io/getting-started/create-a-workflow.html).
 
 ## Get BPMN diagram for examples
-You can download the next diagram available for the next diagram example. We work next steps based on this one.
+You can download the BPMN file available for the next [diagram example](https://github.com/AngelAngelopoulos/ERP-BPM-integration/blob/main/Diagrama_Envios.bpmn). We work next steps based on this one.
 
 ![BPMN_diagram_envios_v2](https://user-images.githubusercontent.com/46906329/116132511-443a3200-a693-11eb-97be-a5244708d987.jpeg)
 
