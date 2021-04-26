@@ -1,10 +1,10 @@
 ## Previous steps
 At this step we must have:  
 - Our **docker container with Zeebe** ([see](https://github.com/AngelAngelopoulos/ERP-BPM-integration/wiki/Zeebe-Installation#start-the-containers-in-the-foreground)).
-- [BPMN diagram to deploy](#) on it.
+- [BPMN diagram to deploy](https://github.com/AngelAngelopoulos/ERP-BPM-integration/blob/main/order-process.bpmn) on it.
 
 ### Startup Zeebe from a docker container
-First, we need go to the route where we have our docker container for Zeebe.  
+First, we need to go to the route where we have our docker container for Zeebe.  
 For example, if I clone the container on `C:\Docker Containers\Zeebe` I need go to:  
 
 `cd C:\Docker Containers\Zeebe\zeebe-docker-compose`
