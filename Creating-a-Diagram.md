@@ -10,7 +10,7 @@ As we see before, we need to design our processes as BPMN diagrams to automate t
 | ![BPMN_symbol_example_pool](https://user-images.githubusercontent.com/46906329/116132691-7055b300-a693-11eb-8b1b-acd56f3800e5.jpg) | **Pools and Lanes:** Allow indicate different processes and stakeholders or users involved.  
 | ![BPMN_symbol_example_tasks](https://user-images.githubusercontent.com/46906329/116132693-7055b300-a693-11eb-9f27-db062c598fba.jpg) | **Tasks:** Represent activities that must be realized. There are many types of them.
 | ![BPMN_symbol_example_gateways_v2](https://user-images.githubusercontent.com/46906329/116132688-7055b300-a693-11eb-9ead-500316aa2f8d.jpg) | **Gateways:**  We can bifurcate the flow sequence using logic gateways (like XOR, OR, AND) or by specific events.
-| ![Events](BPMN_symbol_example_events.jpg) | **Events:** They allow many interactions in the flow sequence like start, end, interrupt, continue, wait (events or specific time), send or receive (messages or signals), conditionate or parallelize the flow in the process.
+| ![BPMN_symbol_example_events](https://user-images.githubusercontent.com/46906329/116132684-6f248600-a693-11eb-9569-94c39f6c3c4c.JPG) | **Events:** They allow many interactions in the flow sequence like start, end, interrupt, continue, wait (events or specific time), send or receive (messages or signals), conditionate or parallelize the flow in the process.
 
 [More information](https://camunda.com/bpmn/reference/) and other available symbols for BPMN 2.0.
 
