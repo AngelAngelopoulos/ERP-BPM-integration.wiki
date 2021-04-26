@@ -32,8 +32,7 @@ In another case we can click and select the start event and a little menu appear
 ![zeebe_creating_diagram_iconMenu](https://user-images.githubusercontent.com/46906329/116132697-70ee4980-a693-11eb-823e-8a113c247e1a.JPG)
 
 ## Diagram tutorial 
-You can follow the next tutorial to learn how to create process diagrams:
-https://stage.docs.zeebe.io/getting-started/create-a-workflow.html
+You can follow the [tutorial to learn how to create process diagrams](https://stage.docs.zeebe.io/getting-started/create-a-workflow.html).
 
 ## Get BPMN diagram for examples
 You can download the next diagram available for the next diagram example. We work next steps based on this one.
