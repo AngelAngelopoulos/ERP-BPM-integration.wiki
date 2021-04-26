@@ -16,7 +16,7 @@ In this folder (zeebe-docker-compose\operate) we start the docker container in t
 `docker-container up -d`
 
 When it started we can access http://localhost:8080/ and we must see a screen like this:  
-![IMAGE_OPERATE]
+![Zeebe_operate](https://user-images.githubusercontent.com/46906329/116153539-1b269b00-a6ad-11eb-8a97-2dd0c5e2bb65.JPG)
 
 The access credentials are:  
 - **User**: *demo*
@@ -68,7 +68,7 @@ When we need to deploy a diagram we can use the Zeebe's command-line interface (
 ```
 
 Then we can see the "Camunda operate" window in the browser and it have to show the deployed diagram.  
-![IMAGEN_DEPLOYED]
+![Zeebe_operate_order_deployed](https://user-images.githubusercontent.com/46906329/116153540-1bbf3180-a6ad-11eb-8ab6-b58747972f7a.JPG)
   
 
 
