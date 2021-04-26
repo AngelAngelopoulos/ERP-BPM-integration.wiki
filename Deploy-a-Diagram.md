@@ -18,6 +18,11 @@ In this folder (zeebe-docker-compose\operate) we start the docker container in t
 When it started we can access http://localhost:8080/ and we must see a screen like this:  
 ![IMAGE_OPERATE]
 
+The access credentials are:  
+- **User**: *demo*
+- **Password**: *demo*
+
+
 *If we can stop the docker container we use `docker-container down` in the same directory that we start it*.
 
 We can test the status of the broker using Zeebe CLI. First, we need back to `zeebe-docker-compose`, then use the command according to your platform.
