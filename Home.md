@@ -3,9 +3,9 @@
 
 ### Configuration
 1. [[Requisites]]
-2. [[ERPNext Installation]]
-3. [[Zeebe Installation]]
-4. [[Open-faas Installation]]
+2. [[ERPNext Environment]]
+3. [[Zeebe Environment]]
+4. [[Open-faas (faas-cli) Environment]]
 
 ### BPM Diagrams
 1. [[Zeebe vs Camunda Modeler]]
