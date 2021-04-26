@@ -1,4 +1,4 @@
-### Authors
+### Collaborators
 
 * Luis Angel Alvarado Hernández
 * Valentin Alberto Robledo Valenciano 
