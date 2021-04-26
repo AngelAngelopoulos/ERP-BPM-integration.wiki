@@ -92,4 +92,10 @@ const zbc = new ZBClient({
 })
 ```
 
-Also, there is a way to create a function without credentials nor login items
+Also, there is a way to create a function without credentials nor login items 
+
+```
+const { ZBClient } = require('zeebe-node')
+
+const zbc = new ZBClient()
+```
