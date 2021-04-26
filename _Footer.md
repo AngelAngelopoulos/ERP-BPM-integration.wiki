@@ -1,4 +1,4 @@
-### Collaborators
+### Colaborators
 
 * Luis Angel Alvarado Hernández
 * Valentin Alberto Robledo Valenciano 
