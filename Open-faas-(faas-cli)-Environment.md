@@ -67,3 +67,21 @@ There are several ways to install OpenFaas but the simplest is through Kuernetes
 ![image](https://user-images.githubusercontent.com/49212229/116308689-715b1300-a76d-11eb-9402-aca2d0f5341c.png)
 ![image](https://user-images.githubusercontent.com/49212229/116308805-95b6ef80-a76d-11eb-99a4-760d370a26fe.png)
 ![image](https://user-images.githubusercontent.com/49212229/116308921-bc752600-a76d-11eb-9248-8f4cc3a632a1.png)
+
+* You can see how the cluster has been created.
+![image](https://user-images.githubusercontent.com/49212229/116309372-4b823e00-a76e-11eb-9dad-9ee8d6cf7886.png)
+
+* If it is displayed you can see your information and if you go to the installed applications tab you can see OpenFaas
+![image](https://user-images.githubusercontent.com/49212229/116314774-2a711b80-a775-11eb-82a4-82cb26a0309d.png)
+![image](https://user-images.githubusercontent.com/49212229/116315047-981d4780-a775-11eb-809a-8a9eceefef26.png)
+
+
+* If it is displayed you can see certain information that will be used to access the OpenFaas dashboard such as the gateway password and the port number.
+![image](https://user-images.githubusercontent.com/49212229/116314271-80918f00-a774-11eb-85b6-9c1fd99c2d55.png)
+
+* To access the dashboard you have to go to API endpoint found in the information section and change the last numbers to the OpenFaas port number. Something like the following will appear, it is only a matter of placing the gateway password (the user is admin by default).
+
+![image](https://user-images.githubusercontent.com/49212229/116315904-d1a28280-a776-11eb-92c1-73c4f37effbe.png)
+
+* Finally OpenFaas will be configured
+![image](https://user-images.githubusercontent.com/49212229/116316324-63aa8b00-a777-11eb-816a-30e30158b754.png)
