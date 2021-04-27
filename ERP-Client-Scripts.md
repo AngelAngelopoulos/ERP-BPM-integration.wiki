@@ -1,7 +1,7 @@
 # Form Script
 ERP allows the use of scripts, these scripts let add client side logic to the forms through javaScript.
 
-_*Note: this scripts also can be added in the server side using Python._}
+_*Note: this scripts also can be added in the server side by using Python._}
 
 A {doctype}.js is always created when a new Doctype is created, this is where we can write the new form script
 
@@ -27,19 +27,19 @@ The Events use _**frm**_ as the first parameter in their handler functions.
 Here are the list of the most common Form Events used:
 * _**setup**_ - triggered once the form is created for the first time
 * _**before_load**_ - triggered before the form is about to load
-* _**onload**_ - 
-* _**refresh**_ - 
-* _**onload_post_render**_ - 
-* _**validate**_ - 
-* _**before_save**_ - 
-* _**after_save**_ - 
-* _**before_submit**_ - 
-* _**on_submit**_ - 
-* _**before_cancel**_ - 
-* _**after_cancel**_ - 
-* _**timeline_refresh**_ - 
-* _**{fieldname}_on_form_rendered**_ - 
-* _**{fieldname}**_ - 
+* _**onload**_ - triggered when the form is loaded and is about to render
+* _**refresh**_ - triggered when the form is loaded and rendered.
+* _**onload_post_render**_ - triggered after the form is loaded and rendered
+* _**validate**_ - triggered before before_save
+* _**before_save**_ - triggered before save is called
+* _**after_save**_ - triggered after form is saved
+* _**before_submit**_ - triggered before submit is called
+* _**on_submit**_ - triggered after form is submitted
+* _**before_cancel**_ - triggered before cancel is called
+* _**after_cancel**_ - triggered after form is cancelled
+* _**timeline_refresh**_ - triggered after form timeline is rendered
+* _**{fieldname}_on_form_rendered**_ - triggered when a row is opened as a form in a Table field
+* _**{fieldname}**_ - triggered when the value of fieldname is changed
 
 ## Client Scripts
 
