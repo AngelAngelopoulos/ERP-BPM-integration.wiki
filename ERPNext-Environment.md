@@ -1,3 +1,20 @@
+# Simple way (in the cloud)
+
+The easiest way to use ERPNext is through the cloud.
+
+As a first step you have to go to the following [site](https://frappecloud.com/signup?via=).
+
+You will have to create an account and then it will ask you to enter all your information related to your company, so you must follow the steps indicated there.
+
+![image](https://user-images.githubusercontent.com/49212229/116193781-8005e380-a6f5-11eb-9b19-c33acd3d681a.png)
+
+After filling in all the fields, a dashboard like the one below will appear where you can directly work with ERPNext.
+Remember that the cloud service has a cost, please verify it according to your needs.
+
+# Another way
+
+The other way to use ERPNext is locally, this way is more complicated, in the same way the steps that must be followed are left but if more information is required or if any problem arises, links to the complete documentation will be provided.
+
 ## Cloning the repository and preliminary steps
 
 ```
