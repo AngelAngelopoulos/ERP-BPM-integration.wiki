@@ -7,14 +7,17 @@ A {doctype}.js is always created when a new Doctype is created, this is where we
 
 ### Syntax:
 
-`frappe.ui.form.on(doctype, {
+```
+frappe.ui.form.on(doctype, {
     event1() {
         // handle event 1
     },
     event2() {
         // handle event 2
     }
-})`
+})
+
+```
 
 ## Client Scripts
 
