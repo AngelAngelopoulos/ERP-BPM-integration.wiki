@@ -19,11 +19,16 @@ frappe.ui.form.on(doctype, {
 
 ```
 
+After the use of the "form" it is neccessary to use a Form Event, this events triggers the Form Scripts.
+The Events use _**frm**_ as the first parameter in their handler functions.
+
 ## Client Scripts
 
 Client Scripts are Custom Form Scripts that were written for a specific logic used in a site.
 
 ### Create a Client Script
 
+To create a new Client Script to be used it´s neccessary to access the frappe framework, right in there the following steps are:
 
+**Home > Customization > Client Script > Click the "New" option**
 
