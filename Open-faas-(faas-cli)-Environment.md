@@ -30,5 +30,17 @@ For more information about faas-cli you can consult the following [site](https:/
 
 ### Docker Hub
 To use the OpenFaas functions it is necessary to have an account in Docker Hub which is quite essential to create on the [site](https://hub.docker.com/).
-The docker hub is where the images of the functions will be stored.
+The docker hub is where the images of the functions will be stored. 
+Username and password will be used later.
 
+![image](https://user-images.githubusercontent.com/49212229/116169536-803cb980-a6ca-11eb-86f4-1ae93cdb4d58.png)
+
+### Creation and configuration of an OpenFaas function
+
+Create a folder where it will be stored.
+
+Example:
+```
+mkdir nombre_carpeta
+cd nombre_carpeta
+```
