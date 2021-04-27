@@ -25,6 +25,6 @@
 3. [[Testing Integration]]
 
 ### Contributors
-1. [[Contributors]]
+1. [[Collaborators]]
 2. [[Partners]]
 3. [[Licence]]
