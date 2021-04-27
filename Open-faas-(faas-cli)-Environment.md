@@ -52,3 +52,18 @@ Login to the Docker Hub account from the terminal is also necessary. This is don
 ```
 docker login -u username -p password
 ```
+
+### Install OpenFaas via Kubernetes
+
+There are several ways to install OpenFaas but the simplest is through Kuernetes which can be provided through various platforms, in this case we will explain how to implement it through the Civo platform, but there are other ways and other platforms.
+
+* First you have to go to the [site](https://www.civo.com/) and create an account and wait for the access request to be accepted.
+* Once inside the dashboard you have to go to the Kubernetes section and click on "Create new cluster".
+![image](https://user-images.githubusercontent.com/49212229/116307514-08bf6680-a76c-11eb-8a33-93153782ed6d.png)
+
+* The following screen will appear here the cluster is configured. You choose a name, the number of instances and the network. The size is also chosen (according to the needs) and the OpenFaas image is chosen.
+
+![image](https://user-images.githubusercontent.com/49212229/116308549-3c4ec080-a76d-11eb-9252-40efa2804f2a.png)
+![image](https://user-images.githubusercontent.com/49212229/116308689-715b1300-a76d-11eb-9402-aca2d0f5341c.png)
+![image](https://user-images.githubusercontent.com/49212229/116308805-95b6ef80-a76d-11eb-99a4-760d370a26fe.png)
+![image](https://user-images.githubusercontent.com/49212229/116308921-bc752600-a76d-11eb-9248-8f4cc3a632a1.png)
