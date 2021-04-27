@@ -4,12 +4,12 @@
 * Processor: 4 Core and 8 Thread 3.7 GHz or >
 * Storage: 500 GB or >
 
-Environments:
+### Environments:
 * Linux
 * Mac
 * Windows
 
-This repository requires:
+### This repository requires:
 * Docker
 * Docker-compose
 * Git
