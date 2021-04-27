@@ -37,4 +37,12 @@ Username and password will be used later.
 
 ![image](https://user-images.githubusercontent.com/49212229/116169536-803cb980-a6ca-11eb-86f4-1ae93cdb4d58.png)
 
-Through the Docker dashboard (local) you will have to log in with the same account that you are using in Docker Hub.
+### Docker desktop configuration
+
+Through the Docker dashboard (What is included when Docker is installed on the computer) you will have to log in with the same account that you are using in Docker Hub.
+
+![image](https://user-images.githubusercontent.com/49212229/116176433-bfbdd280-a6d7-11eb-8d55-8e2649b70342.png)
+
+
+In the settings tab go to the Docker Engine section and change the buildkit to false.
+
