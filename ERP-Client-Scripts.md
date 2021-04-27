@@ -32,3 +32,5 @@ To create a new Client Script to be used it´s neccessary to access the frappe f
 
 **Home > Customization > Client Script > Click the "New" option**
 
+![Client Script creation example](https://frappeframework.com/docs/assets/img/client-script-form.png)
+
