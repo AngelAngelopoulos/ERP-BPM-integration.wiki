@@ -1,6 +1,8 @@
 Note: To see all the complete documentation, as well as information and warnings please go [here](https://github.com/zeebe-io/zeebe-docker-compose).
 
-## Usage
+
+## Linux or MAC
+
 Clone this repository to your local machine:
 ```
 git clone https://github.com/zeebe-io/zeebe-docker-compose
