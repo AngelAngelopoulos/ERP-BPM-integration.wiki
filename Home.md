@@ -24,5 +24,7 @@
 2. [[ERP Webhooks]]
 3. [[Testing Integration]]
 
-
-1. [[Contribution]]
+### Contributors
+1. [[Contributors]]
+2. [[Partners]]
+3. [[Licence]]
