@@ -20,7 +20,26 @@ frappe.ui.form.on(doctype, {
 ```
 
 After the use of the "form" it is neccessary to use a Form Event, this events triggers the Form Scripts.
-The Events use _**frm**_ as the first parameter in their handler functions.
+The Events use _**frm**_ as the first parameter in their handler functions. 
+
+### Form Events
+
+Here are the list of the most common Form Events used:
+* _**setup**_ - triggered once the form is created for the first time
+* _**before_load**_ - triggered before the form is about to load
+* _**onload**_ - 
+* _**refresh**_ - 
+* _**onload_post_render**_ - 
+* _**validate**_ - 
+* _**before_save**_ - 
+* _**after_save**_ - 
+* _**before_submit**_ - 
+* _**on_submit**_ - 
+* _**before_cancel**_ - 
+* _**after_cancel**_ - 
+* _**timeline_refresh**_ - 
+* _**{fieldname}_on_form_rendered**_ - 
+* _**{fieldname}**_ - 
 
 ## Client Scripts
 
