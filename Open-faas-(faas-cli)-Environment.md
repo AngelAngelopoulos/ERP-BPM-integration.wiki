@@ -19,12 +19,14 @@ $ brew install faas-cli
 Note: The brew release may not run the latest minor release but is updated regularly.
 
 ## Windows
-To install the faas-cli on Windows go to [Releases](https://github.com/openfaas/faas-cli/releases) and download the latest faas-cli.exe.
 ### In PowerShell:
 ```
 $version = (Invoke-WebRequest "https://api.github.com/repos/openfaas/faas-cli/releases/latest" | ConvertFrom-Json)[0].tag_name
 (New-Object System.Net.WebClient).DownloadFile("https://github.com/openfaas/faas-cli/releases/download/$version/faas-cli.exe", "faas-cli.exe")
 ```
+In case the above command does not work properly to install the faas-cli on Windows go to [Releases](https://github.com/openfaas/faas-cli/releases) and download the latest faas-cli.exe.
+
+Important: The faas-cli.exe file must be located in the folder where the function will be created.
 
 For more information about faas-cli you can consult the following [site](https://github.com/openfaas/faas-cli).
 
@@ -35,12 +37,4 @@ Username and password will be used later.
 
 ![image](https://user-images.githubusercontent.com/49212229/116169536-803cb980-a6ca-11eb-86f4-1ae93cdb4d58.png)
 
-### Creation and configuration of an OpenFaas function
-
-Create a folder where it will be stored.
-
-Example:
-```
-mkdir nombre_carpeta
-cd nombre_carpeta
-```
+Through the Docker dashboard (local) you will have to log in with the same account that you are using in Docker Hub.
