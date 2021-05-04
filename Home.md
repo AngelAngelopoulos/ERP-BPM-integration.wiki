@@ -19,6 +19,10 @@
 3. [[Deploy a Function]]
 4. [[Testing Functions]]
 
+### Workers & Messages
+1. [[Creating a Worker]]
+2. [[Build a Message]]
+
 ### Linking ERP Doctype to Workflow
 1. [[ERP Client Scripts]]
 2. [[ERP Webhooks]]
