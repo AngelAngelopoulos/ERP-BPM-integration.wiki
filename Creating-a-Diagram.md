@@ -37,6 +37,6 @@ You can follow the [tutorial to learn how to create process diagrams](https://st
 ## Get BPMN diagram for examples
 You can download the BPMN file available for the next [diagram example](https://github.com/AngelAngelopoulos/ERP-BPM-integration/blob/main/Diagrama_Envios.bpmn). We work next steps based on this one.
 
-![BPMN_diagram_envios_v2](https://user-images.githubusercontent.com/46906329/116132511-443a3200-a693-11eb-97be-a5244708d987.jpeg)
+![BPMN_diagram_envios](https://user-images.githubusercontent.com/46906329/117064499-e4273980-aceb-11eb-8059-c4c362197347.jpeg)
 
 More information about [BPMN diagrams on Zeebe](https://stage.docs.zeebe.io/bpmn-workflows/index.html).
