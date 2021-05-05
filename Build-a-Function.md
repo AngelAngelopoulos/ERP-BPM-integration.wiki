@@ -14,7 +14,7 @@ functions:
     image: 
 ```
 
-In the gateway part, the address where you have OpenFaas is placed.
+In the gateway part, the address where you have OpenFaas is placed (see this section for more information).
 In the image section, the docker hub user is placed before the function name as follows:
 user / arrive-message: latest
 
