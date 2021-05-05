@@ -12,3 +12,5 @@ The messages work in such a way that they can wait for the response to the diffe
         timeToLive: zb.Duration.seconds.of(1), // seconds
       });
 ```
+
+Note: These messages are included in the handler.js of their respective previous activity.
