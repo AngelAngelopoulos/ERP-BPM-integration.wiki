@@ -1,7 +1,8 @@
 ## Integration example
 
 Code for the integration of ERP and BPM for the process of sending a package as a demonstration.
-The buttons will be generated in the same ERP for the demonstration of the call to the functions that will execute a step in the process, but this is only as a test.
+The buttons will be generated in the same ERP for the demonstration of the call to the functions
+ that will execute a step in the process, but this is only as a test.
 
 The buttons will appear in the DocType where you have written the script.
 
@@ -31,8 +32,8 @@ frappe.ui.form.on("Sales Order", {
             }
         });
     }
-    /*This function is to receive the name of the script, the name of the function to be executed and the route.It will be called every 
-time a function is executed*/ 
+    /*This function is to receive the name of the script, the name of the function to be executed 
+and the route.It will be called every time a function is executed*/ 
     var handlerFunction = function(scriptname, func_name, route = '/bpm/task/envio') {
         var data = cur_frm.doc;
         var socket = io.connect(host);
@@ -83,8 +84,11 @@ time a function is executed*/
     {
         return (!variable || typeof variable === 'undefined' || variable === '');
     };
-    /*The following ifs will indicate when the call to the handlerFunction should be made and that is where the parameters will be placed.
- As you can see, the only one that differs is the first, since in this it is the only one in which workflow_id and func_name are not defined.*/
+
+    /*The following ifs will indicate when the call to the handlerFunction should be made and that
+ is where the parameters will be placed.
+ As you can see, the only one that differs is the first, since in this it is the only one in which
+ workflow_id and func_name are not defined.*/
     if (isNotDefined(workflow_id) && isNotDefined(func_name)) {
         frm.add_custom_button(__("START BPM Process"), function () {
             handlerFunction("", "start-process")
